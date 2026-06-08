@@ -1,0 +1,2 @@
+# Requirements untuk SHA-256
+# Tidak ada external dependencies, hanya menggunakan standard library
